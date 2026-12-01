@@ -1,1 +1,1 @@
-{"name":"lazyplus","main":"worker.mjs","compatibility_date":"2026-11-01","assets":{"directory":"./public","binding":"ASSETS","run_worker_first":["/api/*"]},"d1_databases":[{"binding":"DB","database_name":"lazyplus","database_id":"REPLACE_WITH_D1_ID"}]}
+{"name":"lazyplus","main":"worker.mjs","compatibility_date":"2026-11-01","assets":{"directory":"./public","binding":"ASSETS","run_worker_first":["/api/*"]},"d1_databases":[{"binding":"DB","database_name":"lazyplus","database_id":"26eb8067-d33e-441a-baa0-a282c29fa52a"}]}
